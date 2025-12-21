@@ -109,13 +109,9 @@ I engage with organizations that value **security-first engineering** and **inno
 
 ## 🧬 Core Principle
 
-```text
-███████╗ ██████╗ ██╗  ██╗███████╗███████╗ ██████╗ ██████╗ ███████╗
-██╔════╝██╔═══██╗╚██╗██╔╝██╔════╝██╔════╝██╔═══██╗██╔══██╗██╔════╝
-█████╗  ██║   ██║ ╚███╔╝ ███████╗█████╗  ██║   ██║██████╔╝███████╗
-██╔══╝  ██║   ██║ ██╔██╗ ╚════██║██╔══╝  ██║   ██║██╔═══╝ ╚════██║
-███████╗╚██████╔╝██╔╝ ██╗███████║███████╗╚██████╔╝██║     ███████║
-╚══════╝ ╚═════╝ ╚═╝  ╚═╝╚══════╝╚══════╝ ╚═════╝ ╚═╝     ╚══════╝
+<h1 align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F81B1B&center=true&vCenter=true&width=435&lines=E0xsecops+|+Emran;CEO+@+Solvex.space;Security+Researcher;Full-Stack+Architect" alt="Typing SVG" />
+</h1>
 
 
 
