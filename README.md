@@ -123,6 +123,129 @@ Real-world **Subdomain Takeover** vulnerability research.
 
 ---
 
+
+
+
+
+
+
+
+<h1 align="center">⚔️ E0xsecops | Emran</h1>
+<p align="center">
+  <b>Founder & CEO @ <a href="https://solvex.space">Solvex.space</a></b><br/>
+  <i>Architecting Fortresses. Breaking Barriers. Scaling Innovation.</i>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=e0xsecops&label=THREAT_INTEL_VIEWS&color=red&style=flat-square" />
+  <img src="https://img.shields.io/github/followers/e0xsecops?label=RECRUITS&style=flat-square&color=red" />
+  <img src="https://img.shields.io/github/stars/e0xsecops?label=REPUTATION&style=flat-square&color=red" />
+</p>
+
+<p align="center">
+  <a href="https://t.me/e0xsecops"><img src="https://img.shields.io/badge/Direct_Line-Telegram-blue?style=for-the-badge&logo=telegram&logoColor=white"/></a>
+  <a href="https://www.youtube.com/@e0xsecops"><img src="https://img.shields.io/badge/Intel_Stream-YouTube-red?style=for-the-badge&logo=youtube&logoColor=white"/></a>
+</p>
+
+---
+
+## ⚡ The Mission
+I operate at the bleeding edge of **Cybersecurity, AI, and Blockchain**. As the CEO of **Solvex.space**, I lead a global elite force of **70+ engineers** solving problems that others deem "impossible." 
+
+> **"I don’t just build software—I weaponize code for defense, dissect systems for truth, and engineer for scale."**
+
+Whether it's an enterprise-grade exploit or a high-frequency trading bot, my philosophy remains: **Understand the grain, then manipulate the wood.**
+
+---
+
+## 🛡️ Pillars of Expertise
+
+* **👑 Strategic Leadership:** Steering **Solvex.space** to deliver mission-critical solutions for global enterprises.
+* **🔍 Offensive Security:** Ranked Bug Hunter on **HackerOne**. Specialized in deep-tissue penetration testing and exploit development.
+* **🏗️ Full-Spectrum Engineering:** From zero-knowledge blockchain protocols to high-performance Flutter ecosystems and AI-driven automation.
+* **🧪 Reverse Engineering:** De-compiling the complex. Expert in binary analysis, malware deconstruction, and bypassing sophisticated obfuscation.
+
+---
+
+## 🛠️ Tech Arsenal
+
+### 🔴 Red Team & Research
+`Web/API/Network Pentesting` • `APK & Binary Analysis` • `OSINT` • `Digital Forensics` • `Traffic Analysis`
+
+### 💻 Development & Architecture
+- **Languages:** `Python` • `Dart` • `Java` • `JavaScript` • `Bash`
+- **Frameworks:** `Flutter (iOS/Android)` • `React` • `FastAPI` • `GraphQL`
+- **Cloud:** `AWS` • `Docker` • `Kubernetes` • `CI/CD Pipelines`
+
+### 🤖 Intelligence & Web3
+- `Algorithmic Trading Systems` • `AI Backtesting` • `On-Chain Analytics` • `Smart Contract Research`
+
+---
+
+## 🚀 Impact & Research
+
+| Project | Focus | Status |
+| :--- | :--- | :--- |
+| **[Tricks-Algo](https://github.com/e0xsecops/Tricks-algorithmic-trading)** | Institutional-grade trading frameworks | `Active` |
+| **[Backtest-AI](https://github.com/e0xsecops/Backtest-AI-trading)** | Machine learning in market volatility | `Research` |
+| **[Ivanti Research](https://github.com/e0xsecops/tracking.info.ivanti.com)** | Real-world Subdomain Takeover Analysis | `Published` |
+
+---
+
+## 📊 Tactical Overview
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=e0xsecops&show_icons=true&theme=radical&hide_border=true&count_private=true"/>
+  <br/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=e0xsecops&layout=compact&theme=radical&hide_border=true"/>
+</p>
+
+---
+
+## 🤝 Establish Contact
+
+I don't just take on "tasks"—I take on **challenges**. I am currently looking for partners and clients who value **security-first engineering** and **extreme problem-solving**.
+
+✅ **Startup/Enterprise Consulting** | ✅ **Security Audits** | ✅ **Elite Dev Partnerships**
+
+> ### **Ready to build the future?**
+> If you need someone who can **own problems end-to-end** and execute with surgical precision, let's talk.
+
+📧 **Telegram:** [@e0xsecops](https://t.me/e0xsecops)  
+🏢 **Enterprise Inquiries:** [Solvex.space](https://solvex.space)
+
+---
+
+<p align="center">
+<code>BUILD</code> • <code>BREAK</code> • <code>FIX</code> • <code>REPEAT</code>
+</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 🧠 What Makes Me Different
 
 ✅ Security-first development mindset  
@@ -165,3 +288,6 @@ Your support fuels **open research & elite engineering**.
 ██╔══╝  ██║   ██║ ██╔██╗ ╚════██║██╔══╝  ██║   ██║██╔═══╝ ╚════██║
 ███████╗╚██████╔╝██╔╝ ██╗███████║███████╗╚██████╔╝██║     ███████║
 ╚══════╝ ╚═════╝ ╚═╝  ╚═╝╚══════╝╚══════╝ ╚═════╝ ╚═╝     ╚══════╝
+
+
+
