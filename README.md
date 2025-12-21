@@ -279,6 +279,164 @@ Your support fuels **open research & elite engineering**.
 
 ---
 
+
+
+
+
+
+
+
+
+
+
+
+<h1 align="center">
+  ⚡ <strong>Emran | E0xsecops</strong>
+</h1>
+<h3 align="center">
+  Founder & CEO @ <a href="https://solvex.space" target="_blank">Solvex.space</a> • Cybersecurity Architect • Full-Stack Engineer
+</h3>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=e0xsecops&label=PROFILE+VIEWS&color=0d1117&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/e0xsecops?label=FOLLOWERS&style=for-the-badge&color=0d1117" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/e0xsecops?label=TOTAL+STARS&style=for-the-badge&color=0d1117" alt="Stars" />
+</p>
+
+<p align="center">
+  <a href="https://t.me/e0xsecops"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
+  <a href="https://www.youtube.com/@e0xsecops"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
+  <a href="https://solvex.space"><img src="https://img.shields.io/badge/Solvex-000000?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website"/></a>
+</p>
+
+---
+
+## 🎯 **Executive Summary**
+
+Leading a **70+ expert team** at **Solvex.space**, I architect and deliver enterprise-grade solutions at the intersection of **security, scalability, and innovation**. My expertise spans offensive security, full-stack development, and emerging technologies—with a proven track record of solving complex problems for startups and enterprises alike.
+
+> **"I don't just build systems—I understand them from the inside out, break them to make them stronger, and scale them to withstand real-world threats."**
+
+---
+
+## 🛡️ **Core Competencies**
+
+### **Leadership & Strategy**
+- **CEO & Technical Architect** – Scaling Solvex.space from concept to 70+ global experts
+- **Enterprise Systems Design** – Production-critical architecture with security-first principles
+- **High-Stakes Security Operations** – Leading complex penetration testing and incident response
+
+### **Technical Mastery**
+- **Offensive Security** – Ranked HackerOne researcher, web/API/network pentesting
+- **Reverse Engineering** – APK/binary analysis, malware deconstruction, obfuscation bypass
+- **Full-Stack Engineering** – Flutter, React, FastAPI, GraphQL, and modern cloud architectures
+- **AI & Blockchain** – Algorithmic trading systems, smart contracts, crypto intelligence
+
+---
+
+## 🔧 **Technical Arsenal**
+
+| **Category** | **Technologies** |
+|--------------|------------------|
+| **Security & RE** | `Web/API Pentesting` • `Reverse Engineering` • `OSINT` • `Digital Forensics` • `Malware Analysis` |
+| **Languages** | `Python` • `Dart` • `Java` • `JavaScript` • `TypeScript` • `Solidity` • `Bash` |
+| **Frontend** | `Flutter` • `React` • `Vue` • `Tailwind CSS` • `Next.js` |
+| **Backend** | `FastAPI` • `Flask` • `GraphQL` • `Node.js` • `PostgreSQL` • `MongoDB` |
+| **DevOps & Cloud** | `AWS` • `Docker` • `Kubernetes` • `Jenkins` • `GitLab CI` • `Linux` |
+| **AI & Blockchain** | `Algorithmic Trading` • `AI Backtesting` • `Web3` • `Smart Contracts` • `On-chain Analytics` |
+
+---
+
+## 🚀 **Notable Projects**
+
+### **Security Research**
+🔐 **[tracking.info.ivanti.com](https://github.com/e0xsecops/tracking.info.ivanti.com)** – Real-world subdomain takeover case study and remediation
+
+### **Trading & AI Systems**
+🤖 **[Tricks-algorithmic-trading](https://github.com/e0xsecops/Tricks-algorithmic-trading)** – Institutional-grade algorithmic trading platform  
+📈 **[Backtest-AI-trading](https://github.com/e0xsecops/Backtest-AI-trading)** – ML-powered trading strategy backtesting engine  
+⚡ **[Algo_trading](https://github.com/e0xsecops/Algo_trading)** – High-frequency trading research framework
+
+### **Enterprise Solutions**
+🏢 **Solvex.space Platform** – End-to-end cybersecurity and development solutions for global clients
+
+---
+
+## 📊 **GitHub Analytics**
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=e0xsecops&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&count_private=true" alt="GitHub Stats" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=e0xsecops&theme=dark&hide_border=true&background=0d1117&stroke=58a6ff&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" alt="GitHub Streak" width="48%" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=e0xsecops&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" />
+</p>
+
+---
+
+## 💼 **Collaboration & Opportunities**
+
+I engage with organizations that value **security-first engineering** and **innovative problem-solving**. Current focus areas:
+
+### **Available For:**
+- ✅ **Enterprise Security Consulting** – Architecture reviews, penetration testing, incident response
+- ✅ **Technical Leadership** – Interim CTO roles, engineering team scaling
+- ✅ **High-Stakes Development** – Mission-critical systems with security requirements
+- ✅ **Blockchain & AI Integration** – Secure implementation of emerging technologies
+- ✅ **Bug Bounty & Security Research** – Targeted security assessments
+
+### **Notable Achievements:**
+- Led **70+ expert team** delivering enterprise solutions
+- **Ranked security researcher** on HackerOne with multiple critical discoveries
+- Architected **production systems** handling millions in transaction volume
+- **Reverse engineered** complex malware and proprietary systems
+
+---
+
+## 📬 **Connect**
+
+<p align="center">
+  <strong>For Security Research:</strong><br/>
+  <a href="https://t.me/e0xsecops"><img src="https://img.shields.io/badge/Telegram_DM-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram DM"/></a>
+  
+  <strong>For Enterprise Inquiries:</strong><br/>
+  <a href="https://solvex.space"><img src="https://img.shields.io/badge/Solvex_Website-000000?style=flat-square&logo=google-chrome&logoColor=white" alt="Website"/></a>
+</p>
+
+---
+
+<p align="center">
+  <em>"In a world of surface-level solutions, I build foundations that withstand chaos."</em><br/><br/>
+  <code>SECURE</code> • <code>BUILD</code> • <code>SCALE</code> • <code>INNOVATE</code>
+</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 🧬 Core Principle
 
 ```text
