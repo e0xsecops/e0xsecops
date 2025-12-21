@@ -26,7 +26,7 @@
   <a href="https://www.youtube.com/@e0xsecops"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
   <a href="https://solvex.space"><img src="https://img.shields.io/badge/Solvex-000000?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website"/></a>
 </p>
----
+
 
 ## ⚡ Executive Summary
 I operate at the bleeding edge of **Cybersecurity, AI, and Blockchain**. As the CEO of **Solvex.space**, I lead an elite global force of **70+ engineers** solving high-stakes technical challenges.
@@ -35,7 +35,7 @@ I operate at the bleeding edge of **Cybersecurity, AI, and Blockchain**. As the 
 
 I specialize in **end-to-end problem ownership**. Whether it’s a zero-day vulnerability or a complex AI-driven blockchain integration, I deliver execution with surgical precision.
 
----
+
 
 ## 🛡️ Strategic Pillars
 
@@ -44,7 +44,7 @@ I specialize in **end-to-end problem ownership**. Whether it’s a zero-day vuln
 | **CEO @ Solvex.space** | **Ranked Bug Hunter** | **Enterprise Architect** |
 | Scaling a 70+ expert team for enterprise-grade delivery. | Proven record on HackerOne for critical web & API exploits. | Building scalable production systems for startups & corps. |
 
----
+
 
 ## 🛠️ Tech Arsenal
 
@@ -59,7 +59,7 @@ I specialize in **end-to-end problem ownership**. Whether it’s a zero-day vuln
 ### 🤖 Intelligence & Web3
 - `Algorithmic Trading Systems` • `AI Backtesting` • `On-Chain Research` • `Crypto Intelligence`
 
----
+
 
 ## 📊 Tactical Overview
 
@@ -72,7 +72,7 @@ I specialize in **end-to-end problem ownership**. Whether it’s a zero-day vuln
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=e0xsecops&theme=radical&hide_border=true" width="87%"/>
 </p>
 
----
+
 
 ## 🚀 Impact & Research
 
@@ -82,7 +82,7 @@ I specialize in **end-to-end problem ownership**. Whether it’s a zero-day vuln
 | **[Backtest-AI](https://github.com/e0xsecops/Backtest-AI-trading)** | Machine learning in market volatility | `Research` |
 | **[Ivanti Research](https://github.com/e0xsecops/tracking.info.ivanti.com)** | Real-world Subdomain Takeover Analysis | `Published` |
 
----
+
 
 ## 🤝 Let's Execute
 I am currently accepting inquiries for:
