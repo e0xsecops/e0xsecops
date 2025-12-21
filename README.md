@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=E0xsecops%20%7C%20CEO%20@%20Solvex.space&fontAlign=50&fontAlignY=40&color=0:000000,100:ff0000&fontColor=ffffff&animation=fadeIn"/>
+</p>
+
 <h1 align="center">👋 Hi, I'm Emran (E0xsecops)</h1>
 
 <p align="center">
@@ -131,15 +135,9 @@ I’m open to:
 ## 🧬 Core Principle
 
 ```text
-<svg width="1200" height="300" xmlns="http://www.w3.org/2000/svg">
-  <rect width="1200" height="300" fill="black"/>
-  <text x="50%" y="45%" text-anchor="middle" fill="red"
-        font-size="60" font-family="monospace">
-    E0xsecops
-  </text>
-  <text x="50%" y="65%" text-anchor="middle" fill="white"
-        font-size="24" font-family="monospace">
-    CEO • Cybersecurity • Engineering • AI • Blockchain
-  </text>
-</svg>
-
+███████╗ ██████╗ ██╗  ██╗███████╗███████╗ ██████╗ ██████╗ ███████╗
+██╔════╝██╔═══██╗╚██╗██╔╝██╔════╝██╔════╝██╔═══██╗██╔══██╗██╔════╝
+█████╗  ██║   ██║ ╚███╔╝ ███████╗█████╗  ██║   ██║██████╔╝███████╗
+██╔══╝  ██║   ██║ ██╔██╗ ╚════██║██╔══╝  ██║   ██║██╔═══╝ ╚════██║
+███████╗╚██████╔╝██╔╝ ██╗███████║███████╗╚██████╔╝██║     ███████║
+╚══════╝ ╚═════╝ ╚═╝  ╚═╝╚══════╝╚══════╝ ╚═════╝ ╚═╝     ╚══════╝
