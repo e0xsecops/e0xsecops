@@ -27,6 +27,7 @@
   <a href="https://solvex.space"><img src="https://img.shields.io/badge/Solvex-000000?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website"/></a>
 </p>
 
+---
 
 ## ⚡ Executive Summary
 I operate at the bleeding edge of **Cybersecurity, AI, and Blockchain**. As the CEO of **Solvex.space**, I lead an elite global force of **70+ engineers** solving high-stakes technical challenges.
@@ -35,6 +36,8 @@ I operate at the bleeding edge of **Cybersecurity, AI, and Blockchain**. As the 
 
 I specialize in **end-to-end problem ownership**. Whether it’s a zero-day vulnerability or a complex AI-driven blockchain integration, I deliver execution with surgical precision.
 
+
+---
 
 
 ## 🛡️ Strategic Pillars
