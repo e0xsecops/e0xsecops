@@ -437,6 +437,133 @@ I engage with organizations that value **security-first engineering** and **inno
 
 
 
+
+
+
+<h1 align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F81B1B&center=true&vCenter=true&width=435&lines=E0xsecops+|+Emran;CEO+@+Solvex.space;Security+Researcher;Full-Stack+Architect" alt="Typing SVG" />
+</h1>
+
+<p align="center">
+  <b>Architecting Fortresses • Breaking Barriers • Scaling Innovation</b><br/>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=e0xsecops&label=THREAT_INTEL_VIEWS&color=red&style=flat-square" />
+  <img src="https://img.shields.io/github/followers/e0xsecops?label=NETWORK_RECRUITS&style=flat-square&color=red" />
+  <img src="https://img.shields.io/github/stars/e0xsecops?label=REPUTATION_RANK&style=flat-square&color=red" />
+</p>
+
+<p align="center">
+  <a href="https://t.me/e0xsecops"><img src="https://img.shields.io/badge/Direct_Line-Telegram-blue?style=for-the-badge&logo=telegram&logoColor=white"/></a>
+  <a href="https://www.youtube.com/@e0xsecops"><img src="https://img.shields.io/badge/Intel_Stream-YouTube-red?style=for-the-badge&logo=youtube&logoColor=white"/></a>
+</p>
+
+---
+
+## ⚡ Executive Summary
+I operate at the bleeding edge of **Cybersecurity, AI, and Blockchain**. As the CEO of **Solvex.space**, I lead an elite global force of **70+ engineers** solving high-stakes technical challenges.
+
+> **"I don’t just build software—I weaponize code for defense and dissect systems for truth."**
+
+I specialize in **end-to-end problem ownership**. Whether it’s a zero-day vulnerability or a complex AI-driven blockchain integration, I deliver execution with surgical precision.
+
+---
+
+## 🛡️ Strategic Pillars
+
+| 👑 Leadership | 🔍 Offensive Security | 🏗️ Engineering |
+| :--- | :--- | :--- |
+| **CEO @ Solvex.space** | **Ranked Bug Hunter** | **Enterprise Architect** |
+| Scaling a 70+ expert team for enterprise-grade delivery. | Proven record on HackerOne for critical web & API exploits. | Building scalable production systems for startups & corps. |
+
+---
+
+## 🛠️ Tech Arsenal
+
+### 🔴 Red Team & Cyber Operations
+`Web/API/Network Pentesting` • `APK & Binary Analysis` • `Reverse Engineering` • `OSINT` • `Digital Forensics`
+
+### 💻 Development & Scale
+- **Languages:** `Python` • `Dart` • `Java` • `JavaScript` • `Bash`
+- **Frontend/Mobile:** `Flutter` • `React` • `Tailwind` • `Clean Architecture`
+- **Backend/DevOps:** `FastAPI` • `Docker` • `Kubernetes` • `AWS` • `GraphQL`
+
+### 🤖 Intelligence & Web3
+- `Algorithmic Trading Systems` • `AI Backtesting` • `On-Chain Research` • `Crypto Intelligence`
+
+---
+
+## 📊 Tactical Overview
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=e0xsecops&show_icons=true&theme=radical&hide_border=true&count_private=true" width="48%"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=e0xsecops&layout=compact&theme=radical&hide_border=true" width="38%"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=e0xsecops&theme=radical&hide_border=true" width="87%"/>
+</p>
+
+---
+
+## 🚀 Impact & Research
+
+🔹 **[Tricks-algorithmic-trading](https://github.com/e0xsecops/Tricks-algorithmic-trading)** – High-frequency trading framework.  
+🔹 **[Backtest-AI-trading](https://github.com/e0xsecops/Backtest-AI-trading)** – Machine learning market analysis.  
+🔹 **[Ivanti Subdomain Takeover](https://github.com/e0xsecops/tracking.info.ivanti.com)** – Published security research.
+
+---
+
+## 🤝 Let's Execute
+I am currently accepting inquiries for:
+- 🔐 **High-Impact Security Audits**
+- 🚀 **Venture & Startup Technical Consulting**
+- 🧠 **Advanced Full-Stack/Mobile Engineering**
+
+> ### **Ready to build the future?**
+> If you need a partner who can **own the outcome**, not just the task—let’s talk.
+
+📩 **Telegram:** [@e0xsecops](https://t.me/e0xsecops) | 🏢 **Enterprise:** [Solvex.space](https://solvex.space)
+
+---
+
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=red&height=100&section=footer" />
+</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 🧬 Core Principle
 
 ```text
