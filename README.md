@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=E0xsecops%20%7C%20CEO%20@%20Solvex.space&fontAlign=50&fontAlignY=40&color=0:000000,100:ff0000&fontColor=ffffff&animation=fadeIn"/>
-</p>
-
 <h1 align="center">👋 Hi, I'm Emran (E0xsecops)</h1>
 
 <p align="center">
@@ -18,7 +14,6 @@
 <p align="center">
   <a href="https://t.me/e0xsecops"><img src="https://img.shields.io/badge/Telegram-000?style=for-the-badge&logo=telegram"/></a>
   <a href="https://www.youtube.com/@e0xsecops"><img src="https://img.shields.io/badge/YouTube-000?style=for-the-badge&logo=youtube"/></a>
-  <a href="https://emrans.web"><img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=google-chrome"/></a>
 </p>
 
 ---
@@ -41,13 +36,32 @@ I operate at the intersection of **security, performance, and scale**.
 
 ## 🏢 Leadership & Roles
 
-- 👑 **CEO & Founder** — Solvex.space  
-- 🛡️ **Ranked Bug Hunter** — HackerOne  
+- 👑 **Founder & CEO — Solvex.space**  
+  Architect and technical leader of a **70+ member global team** delivering **security-first, enterprise-grade solutions** across cybersecurity, AI, blockchain, and software engineering.
+
+- 🏗️ **Enterprise Systems Architect**  
+  Designed, built, and delivered **scalable, production-critical systems** for startups and enterprises, with a focus on performance, security, and reliability.
+
+- 🔥 **High-Risk Security Operations Lead**  
+  Led and executed **complex, high-impact security engagements**, including real-world exploitation, incident analysis, and remediation of critical vulnerabilities.
+
+- 🛡️ **Ranked Bug Hunter — HackerOne**  
+  Proven track record in discovering and responsibly disclosing **real-world vulnerabilities** across web, API, and infrastructure targets.
+
 - 🧩 **Reverse Engineer & Malware Analyst**  
-- 📱 **Flutter Mobile App Developer**  
-- 🌐 **Full-Stack Web Developer**  
-- 🤖 **AI / Automation Engineer**  
-- 🔗 **Blockchain & Crypto Researcher**
+  Expert in **binary analysis, APK reversing, obfuscation bypass**, and understanding attacker methodologies from the inside out.
+
+- 📱 **Flutter Mobile App Engineer (Android / iOS)**  
+  Built **production-ready, high-performance mobile applications** with clean architecture and security-first design.
+
+- 🌐 **Senior Full-Stack Web Engineer**  
+  End-to-end development of **modern web platforms**, from frontend UX to backend APIs and cloud deployment.
+
+- 🤖 **AI & Automation Engineer**  
+  Designed **intelligent automation systems**, AI-assisted analytics, and data-driven solutions for real-world use cases.
+
+- 🔗 **Blockchain & Crypto Researcher**  
+  Specialized in **crypto intelligence, algorithmic trading systems, on-chain research**, and blockchain-based integrations.
 
 ---
 
@@ -129,6 +143,16 @@ I’m open to:
 
 📩 **Telegram:** https://t.me/e0xsecops  
 🏢 **Company:** https://solvex.space  
+
+## ❤️ Support & Sponsorship
+
+If my research, tools, or security work helps you:
+
+- ⭐ Star repositories
+- 🤝 Sponsor my work
+- 🏢 Hire Solvex.space for enterprise needs
+
+Your support fuels **open research & elite engineering**.
 
 ---
 
