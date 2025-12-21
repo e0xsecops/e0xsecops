@@ -406,39 +406,88 @@ I engage with organizations that value **security-first engineering** and **inno
 
 ---
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <p align="center">
   <em>"In a world of surface-level solutions, I build foundations that withstand chaos."</em><br/><br/>
   <code>SECURE</code> • <code>BUILD</code> • <code>SCALE</code> • <code>INNOVATE</code>
 </p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 <h1 align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F81B1B&center=true&vCenter=true&width=435&lines=E0xsecops+|+Emran;CEO+@+Solvex.space;Security+Researcher;Full-Stack+Architect" alt="Typing SVG" />
@@ -449,16 +498,16 @@ I engage with organizations that value **security-first engineering** and **inno
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=e0xsecops&label=THREAT_INTEL_VIEWS&color=red&style=flat-square" />
-  <img src="https://img.shields.io/github/followers/e0xsecops?label=NETWORK_RECRUITS&style=flat-square&color=red" />
-  <img src="https://img.shields.io/github/stars/e0xsecops?label=REPUTATION_RANK&style=flat-square&color=red" />
+  <img src="https://komarev.com/ghpvc/?username=e0xsecops&label=PROFILE+VIEWS&color=0d1117&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/e0xsecops?label=FOLLOWERS&style=for-the-badge&color=0d1117" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/e0xsecops?label=TOTAL+STARS&style=for-the-badge&color=0d1117" alt="Stars" />
 </p>
 
 <p align="center">
-  <a href="https://t.me/e0xsecops"><img src="https://img.shields.io/badge/Direct_Line-Telegram-blue?style=for-the-badge&logo=telegram&logoColor=white"/></a>
-  <a href="https://www.youtube.com/@e0xsecops"><img src="https://img.shields.io/badge/Intel_Stream-YouTube-red?style=for-the-badge&logo=youtube&logoColor=white"/></a>
+  <a href="https://t.me/e0xsecops"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
+  <a href="https://www.youtube.com/@e0xsecops"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
+  <a href="https://solvex.space"><img src="https://img.shields.io/badge/Solvex-000000?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website"/></a>
 </p>
-
 ---
 
 ## ⚡ Executive Summary
@@ -509,9 +558,11 @@ I specialize in **end-to-end problem ownership**. Whether it’s a zero-day vuln
 
 ## 🚀 Impact & Research
 
-🔹 **[Tricks-algorithmic-trading](https://github.com/e0xsecops/Tricks-algorithmic-trading)** – High-frequency trading framework.  
-🔹 **[Backtest-AI-trading](https://github.com/e0xsecops/Backtest-AI-trading)** – Machine learning market analysis.  
-🔹 **[Ivanti Subdomain Takeover](https://github.com/e0xsecops/tracking.info.ivanti.com)** – Published security research.
+| Project | Focus | Status |
+| :--- | :--- | :--- |
+| **[Tricks-Algo](https://github.com/e0xsecops/Tricks-algorithmic-trading)** | Institutional-grade trading frameworks | `Active` |
+| **[Backtest-AI](https://github.com/e0xsecops/Backtest-AI-trading)** | Machine learning in market volatility | `Research` |
+| **[Ivanti Research](https://github.com/e0xsecops/tracking.info.ivanti.com)** | Real-world Subdomain Takeover Analysis | `Published` |
 
 ---
 
@@ -521,48 +572,22 @@ I am currently accepting inquiries for:
 - 🚀 **Venture & Startup Technical Consulting**
 - 🧠 **Advanced Full-Stack/Mobile Engineering**
 
+## 💼 **Collaboration & Opportunities**
+
+I engage with organizations that value **security-first engineering** and **innovative problem-solving**. Current focus areas:
+
 > ### **Ready to build the future?**
 > If you need a partner who can **own the outcome**, not just the task—let’s talk.
 
-📩 **Telegram:** [@e0xsecops](https://t.me/e0xsecops) | 🏢 **Enterprise:** [Solvex.space](https://solvex.space)
-
----
+## 📬 **Connect**
 
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=red&height=100&section=footer" />
+  <strong>For Security Research:</strong><br/>
+  <a href="https://t.me/e0xsecops"><img src="https://img.shields.io/badge/Telegram_DM-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram DM"/></a>
+  
+  <strong>For Enterprise Inquiries:</strong><br/>
+  <a href="https://solvex.space"><img src="https://img.shields.io/badge/Solvex_Website-000000?style=flat-square&logo=google-chrome&logoColor=white" alt="Website"/></a>
 </p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 ## 🧬 Core Principle
 
